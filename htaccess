@@ -1,0 +1,28 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# --- Redirect old Tilda pretty URLs to new clean folder URLs ---
+RewriteRule ^production/?$ /products/ [R=301,L]
+RewriteRule ^veduchi/?$ /projects/veduchi/ [R=301,L]
+RewriteRule ^r-215/?$ /projects/r-215/ [R=301,L]
+RewriteRule ^dubrovka/?$ /projects/dubrovka/ [R=301,L]
+RewriteRule ^test/?$ / [R=301,L]
+
+# --- Redirect old exported page files to new clean folder URLs ---
+RewriteRule ^page20457031\.html$ / [R=301,L]
+RewriteRule ^page129910576\.html$ / [R=301,L]
+RewriteRule ^page20589197\.html$ /products/ [R=301,L]
+RewriteRule ^page43415420\.html$ /projects/ [R=301,L]
+RewriteRule ^page43385433\.html$ /projects/veduchi/ [R=301,L]
+RewriteRule ^page43420274\.html$ /projects/r-215/ [R=301,L]
+RewriteRule ^page94737386\.html$ /projects/dubrovka/ [R=301,L]
+
+# --- Enforce trailing slash on directory-style URLs (no dot, not already slashed) ---
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]+$
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.+)$ /$1/ [R=301,L]
