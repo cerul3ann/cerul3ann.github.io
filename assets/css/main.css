@@ -183,6 +183,35 @@ button { font-family: inherit; }
 .drawer__contacts a:not(.btn) { color: #d7dce2; font-size: 16px; font-weight: 500; }
 .drawer__contacts .btn { margin-top: 6px; }
 
+/* ============ LANGUAGE SWITCHER ============ */
+.lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.lang__opt {
+  color: #9aa3ad;
+  padding: 4px 3px;
+  transition: color .18s var(--ease);
+}
+.lang__opt:hover { color: #fff; }
+.lang__opt.is-active { color: var(--accent); cursor: default; }
+.lang__sep { color: #3c434e; }
+.drawer__lang {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+  font-size: 17px;
+}
+.drawer__lang .lang__opt { color: #d7dce2; padding: 6px 2px; }
+.drawer__lang .lang__opt.is-active { color: var(--accent); }
+.drawer__lang .lang__sep { color: rgba(255,255,255,.25); }
+
 /* ============ BUTTONS ============ */
 .btn {
   display: inline-flex;

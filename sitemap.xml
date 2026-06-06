@@ -1,53 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 	<url>
 		<loc>https://rc-technologies.ru/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>1.0</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/about/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.8</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/about/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/about/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/about/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/services/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.9</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/services/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/services/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/services/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/products/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.9</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/products/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/products/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/products/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/projects/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.8</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/projects/veduchi/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.6</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/veduchi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/veduchi/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/veduchi/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/projects/r-215/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.6</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/r-215/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/r-215/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/r-215/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/projects/dubrovka/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.6</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/dubrovka/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/dubrovka/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/dubrovka/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/reviews/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.6</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/reviews/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/reviews/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/reviews/"/>
 	</url>
 	<url>
 		<loc>https://rc-technologies.ru/contacts/</loc>
-		<lastmod>2026-06-05</lastmod>
+		<lastmod>2026-06-06</lastmod>
 		<priority>0.7</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/contacts/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/contacts/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/contacts/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.9</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/about/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.7</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/about/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/about/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/about/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/services/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.8</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/services/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/services/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/services/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/products/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.8</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/products/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/products/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/products/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/projects/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.7</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/projects/veduchi/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.5</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/veduchi/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/veduchi/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/veduchi/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/projects/r-215/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.5</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/r-215/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/r-215/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/r-215/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/projects/dubrovka/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.5</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/projects/dubrovka/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/projects/dubrovka/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/projects/dubrovka/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/reviews/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.5</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/reviews/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/reviews/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/reviews/"/>
+	</url>
+	<url>
+		<loc>https://rc-technologies.ru/en/contacts/</loc>
+		<lastmod>2026-06-06</lastmod>
+		<priority>0.6</priority>
+		<xhtml:link rel="alternate" hreflang="ru" href="https://rc-technologies.ru/contacts/"/>
+		<xhtml:link rel="alternate" hreflang="en" href="https://rc-technologies.ru/en/contacts/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://rc-technologies.ru/contacts/"/>
 	</url>
 </urlset>

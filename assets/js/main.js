@@ -35,10 +35,12 @@
     return p;
   }
   var path = normalize(location.pathname);
+  /* a language root such as "/" or "/en/" should match exactly, not as a prefix */
+  var isLangRoot = /^\/([a-z]{2}\/)?$/;
   doc.querySelectorAll(".nav__list a, .drawer__list a").forEach(function (a) {
     var href = normalize(a.getAttribute("href") || "");
-    if (href === "/") {
-      if (path === "/") a.classList.add("is-active");
+    if (isLangRoot.test(href)) {
+      if (path === href) a.classList.add("is-active");
     } else if (path === href || path.indexOf(href) === 0) {
       a.classList.add("is-active");
     }
@@ -81,13 +83,17 @@
   /* lightbox gallery */
   var tiles = Array.prototype.slice.call(doc.querySelectorAll("[data-lb]"));
   if (tiles.length) {
+    var isEn = (doc.documentElement.lang || "ru").toLowerCase().indexOf("en") === 0;
+    var lbl = isEn
+      ? { close: "Close", prev: "Previous", next: "Next" }
+      : { close: "Закрыть", prev: "Назад", next: "Вперёд" };
     var box = doc.createElement("div");
     box.className = "lightbox";
     box.innerHTML =
-      '<button class="lightbox__close" aria-label="Закрыть">&times;</button>' +
-      '<button class="lightbox__nav lightbox__nav--prev" aria-label="Назад">&#8249;</button>' +
+      '<button class="lightbox__close" aria-label="' + lbl.close + '">&times;</button>' +
+      '<button class="lightbox__nav lightbox__nav--prev" aria-label="' + lbl.prev + '">&#8249;</button>' +
       '<img alt="">' +
-      '<button class="lightbox__nav lightbox__nav--next" aria-label="Вперёд">&#8250;</button>';
+      '<button class="lightbox__nav lightbox__nav--next" aria-label="' + lbl.next + '">&#8250;</button>';
     doc.body.appendChild(box);
     var lbImg = box.querySelector("img");
     var idx = 0;
