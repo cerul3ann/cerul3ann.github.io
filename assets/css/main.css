@@ -37,7 +37,7 @@ body {
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img { max-width: 100%; display: block; }
@@ -251,6 +251,7 @@ button { font-family: inherit; }
 .section--alt { background: var(--bg-alt); }
 .section--panel { background: var(--bg-panel); }
 .section--tight { padding: clamp(40px, 5vw, 64px) 0; }
+.subnav ~ .section[id] { scroll-margin-top: 100px; }
 
 .section-head { max-width: 720px; margin-bottom: clamp(34px, 4vw, 52px); }
 .section-head--center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -385,7 +386,7 @@ button { font-family: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .subnav__list {
-  display: flex; flex-wrap: wrap; gap: 6px 4px;
+  display: flex; flex-wrap: nowrap; gap: 6px 4px;
   margin: 0; padding: 0;
   list-style: none;
   overflow-x: auto;
@@ -410,6 +411,8 @@ button { font-family: inherit; }
   gap: clamp(32px, 4vw, 64px);
   align-items: start;
 }
+/* allow grid text/media columns to shrink instead of forcing overflow */
+.about__grid > *, .hero__inner > * { min-width: 0; }
 .prose p { margin-bottom: 18px; color: var(--ink-2); font-size: 16.5px; line-height: 1.72; }
 .prose p:last-child { margin-bottom: 0; }
 .prose .lead { font-size: 19px; color: var(--ink); font-weight: 500; }
@@ -435,10 +438,12 @@ button { font-family: inherit; }
 
 /* ============ SERVICE CARDS ============ */
 .cards {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 22px;
 }
+.cards > .scard { flex: 0 1 calc((100% - 44px) / 3); }
 .scard {
   display: flex; flex-direction: column;
   background: #fff;
@@ -801,11 +806,10 @@ button { font-family: inherit; }
 .fab__tel { background: var(--accent); }
 
 /* ============ REVEAL ANIMATION ============ */
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity .6s var(--ease), transform .6s var(--ease);
-}
+.reveal { transition: opacity .6s var(--ease), transform .6s var(--ease); }
+/* hidden initial state applies ONLY when JS is active (html.js); without JS
+   the content remains fully visible — no empty zones from un-fired reveals */
+.js .reveal { opacity: 0; transform: translateY(22px); }
 .reveal.in { opacity: 1; transform: none; }
 .reveal[data-d="1"] { transition-delay: .08s; }
 .reveal[data-d="2"] { transition-delay: .16s; }
@@ -824,13 +828,12 @@ button { font-family: inherit; }
 .errpage .hero__cta { justify-content: center; margin-top: 0; }
 
 /* ============ RESPONSIVE ============ */
+/* header switches to mobile (burger) and the main multi-column layout
+   collapses at the SAME breakpoint, so they always stay coherent */
 @media (max-width: 1100px) {
   .nav, .header__phone, .header__actions .btn { display: none; }
   .burger { display: block; }
-  .subnav { top: 0; }
-}
-@media (max-width: 1024px) {
-  .cards { grid-template-columns: repeat(2, 1fr); }
+  .cards > .scard { flex-basis: calc((100% - 22px) / 2); }
   .catalog { grid-template-columns: repeat(2, 1fr); }
   .projects { grid-template-columns: repeat(2, 1fr); }
   .adv { grid-template-columns: 1fr; }
@@ -849,5 +852,6 @@ button { font-family: inherit; }
   .cta-band .hero__cta, .cta-band .btn { width: 100%; }
 }
 @media (max-width: 520px) {
-  .cards, .catalog, .projects { grid-template-columns: 1fr; }
+  .catalog, .projects { grid-template-columns: 1fr; }
+  .cards > .scard { flex-basis: 100%; }
 }

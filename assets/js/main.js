@@ -3,6 +3,10 @@
 
   var doc = document;
 
+  /* progressive enhancement flag: reveal animations only apply once JS runs,
+     so all content stays visible if JS fails or loads late */
+  doc.documentElement.classList.add("js");
+
   /* sticky header shadow on scroll */
   var header = doc.querySelector(".header");
   function onScroll() {
