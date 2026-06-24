@@ -79,8 +79,9 @@
   </div>
 </div>
 
+<main>
 <section class="phero">
-  <div class="phero__bg" style="background-image:url('/assets/images/services/production.jpg')"></div>
+  <div class="phero__bg" style="background-image:url('/assets/images/services/production.jpg');background-image:image-set(url('/assets/images/services/production.webp') type('image/webp'), url('/assets/images/services/production.jpg') type('image/jpeg'))"></div>
   <div class="container phero__inner">
     <nav class="crumbs reveal" aria-label="Хлебные крошки">
       <a href="/">Главная</a><span>/</span><b>Услуги</b>
@@ -105,7 +106,7 @@
 <section class="section" id="proizvodstvo">
   <div class="container">
     <div class="about__grid">
-      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><img src="/assets/images/services/production.jpg" alt="Производство геосинтетических материалов" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><picture><source type="image/webp" srcset="/assets/images/services/production.webp"><img src="/assets/images/services/production.jpg" alt="Производство геосинтетических материалов" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div>
       <div class="prose reveal" data-d="1">
         <span class="eyebrow">Услуга 01</span>
         <h2 class="section-title" style="margin-bottom:14px">Производство</h2>
@@ -120,7 +121,7 @@
 <section class="section section--alt" id="postavka-geo">
   <div class="container">
     <div class="about__grid">
-      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><img src="/assets/images/services/supply-geosynthetics.jpg" alt="Поставка геосинтетических материалов" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><picture><source type="image/webp" srcset="/assets/images/services/supply-geosynthetics.webp"><img src="/assets/images/services/supply-geosynthetics.jpg" alt="Поставка геосинтетических материалов" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div>
       <div class="prose reveal" data-d="1">
         <span class="eyebrow">Услуга 02</span>
         <h2 class="section-title" style="margin-bottom:14px">Поставка геосинтетических материалов</h2>
@@ -135,7 +136,7 @@
 <section class="section" id="postavka-truby">
   <div class="container">
     <div class="about__grid">
-      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><img src="/assets/images/services/supply-pipes.png" alt="Поставка гофрированных труб" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><picture><source type="image/webp" srcset="/assets/images/services/supply-pipes.webp"><img src="/assets/images/services/supply-pipes.png" alt="Поставка гофрированных труб" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div>
       <div class="prose reveal" data-d="1">
         <span class="eyebrow">Услуга 03</span>
         <h2 class="section-title" style="margin-bottom:14px">Поставка гофрированных труб</h2>
@@ -150,7 +151,7 @@
 <section class="section section--alt" id="montazh">
   <div class="container">
     <div class="about__grid">
-      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><img src="/assets/images/services/installation.png" alt="Монтаж материалов на объекте" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><picture><source type="image/webp" srcset="/assets/images/services/installation.webp"><img src="/assets/images/services/installation.png" alt="Монтаж материалов на объекте" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div>
       <div class="prose reveal" data-d="1">
         <span class="eyebrow">Услуга 04</span>
         <h2 class="section-title" style="margin-bottom:14px">Монтаж</h2>
@@ -165,7 +166,7 @@
 <section class="section" id="upravlenie-mehanizacii">
   <div class="container">
     <div class="about__grid">
-      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><img src="/assets/images/projects/r-215/r-215-02.jpg" alt="Механизированные работы на строительном объекте" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="scard__media reveal" style="border-radius:var(--radius);aspect-ratio:16/11"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-02.webp"><img src="/assets/images/projects/r-215/r-215-02.jpg" alt="Механизированные работы на строительном объекте" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div>
       <div class="prose reveal" data-d="1">
         <span class="eyebrow">Услуга 05</span>
         <h2 class="section-title" style="margin-bottom:14px">Управление механизации</h2>
@@ -190,6 +191,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
@@ -203,7 +206,7 @@
         </div>
       </div>
       <div>
-        <h4>Навигация</h4>
+        <p class="footer__title">Навигация</p>
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
@@ -214,7 +217,7 @@
         </ul>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <p class="footer__title">Контакты</p>
         <div class="footer__contacts">
           <a href="tel:79671950555">+7 (967) 195-05-55</a>
           <a href="mailto:rc-technologies@yandex.ru">RC-Technologies@yandex.ru</a>

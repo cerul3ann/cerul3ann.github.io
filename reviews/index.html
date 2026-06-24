@@ -79,8 +79,9 @@
   </div>
 </div>
 
+<main>
 <section class="phero">
-  <div class="phero__bg" style="background-image:url('/assets/images/certificates/certificate-01.jpg')"></div>
+  <div class="phero__bg" style="background-image:url('/assets/images/certificates/certificate-01.jpg');background-image:image-set(url('/assets/images/certificates/certificate-01.webp') type('image/webp'), url('/assets/images/certificates/certificate-01.jpg') type('image/jpeg'))"></div>
   <div class="container phero__inner">
     <nav class="crumbs reveal" aria-label="Хлебные крошки">
       <a href="/">Главная</a><span>/</span><b>Отзывы и сертификаты</b>
@@ -94,10 +95,10 @@
 <section class="section">
   <div class="container">
     <div class="gallery gallery--cert">
-      <a class="gtile gtile--cert reveal" data-lb="/assets/images/certificates/certificate-01.jpg" data-cap="Сертификат RC-Technologies"><img loading="lazy" src="/assets/images/certificates/certificate-01.jpg" alt="Сертификат компании RC-Technologies"></a>
-      <a class="gtile gtile--cert reveal" data-d="1" data-lb="/assets/images/certificates/certificate-02.jpg" data-cap="Сертификат RC-Technologies"><img loading="lazy" src="/assets/images/certificates/certificate-02.jpg" alt="Сертификат компании RC-Technologies"></a>
-      <a class="gtile gtile--cert reveal" data-d="2" data-lb="/assets/images/certificates/certificate-03.jpg" data-cap="Сертификат RC-Technologies"><img loading="lazy" src="/assets/images/certificates/certificate-03.jpg" alt="Сертификат компании RC-Technologies"></a>
-      <a class="gtile gtile--cert reveal" data-d="3" data-lb="/assets/images/reviews/review-01.jpg" data-cap="Отзыв клиента"><img loading="lazy" src="/assets/images/reviews/review-01.jpg" alt="Отзыв клиента о работе RC-Technologies"></a>
+      <a class="gtile gtile--cert reveal" data-lb="/assets/images/certificates/certificate-01.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-01.webp"><img loading="lazy" src="/assets/images/certificates/certificate-01.jpg" alt="Сертификат компании RC-Technologies"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="1" data-lb="/assets/images/certificates/certificate-02.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-02.webp"><img loading="lazy" src="/assets/images/certificates/certificate-02.jpg" alt="Сертификат компании RC-Technologies"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="2" data-lb="/assets/images/certificates/certificate-03.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-03.webp"><img loading="lazy" src="/assets/images/certificates/certificate-03.jpg" alt="Сертификат компании RC-Technologies"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="3" data-lb="/assets/images/reviews/review-01.webp" data-cap="Отзыв клиента"><picture><source type="image/webp" srcset="/assets/images/reviews/review-01.webp"><img loading="lazy" src="/assets/images/reviews/review-01.jpg" alt="Отзыв клиента о работе RC-Technologies"></picture></a>
     </div>
   </div>
 </section>
@@ -116,6 +117,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
@@ -129,7 +132,7 @@
         </div>
       </div>
       <div>
-        <h4>Навигация</h4>
+        <p class="footer__title">Навигация</p>
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
@@ -140,7 +143,7 @@
         </ul>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <p class="footer__title">Контакты</p>
         <div class="footer__contacts">
           <a href="tel:79671950555">+7 (967) 195-05-55</a>
           <a href="mailto:rc-technologies@yandex.ru">RC-Technologies@yandex.ru</a>

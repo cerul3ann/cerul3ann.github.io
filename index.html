@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/images/hero/road-network.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 <body>
@@ -80,6 +81,7 @@
 </div>
 
 <!-- hero -->
+<main>
 <section class="hero">
   <div class="container hero__inner">
     <div>
@@ -101,7 +103,7 @@
       </div>
     </div>
     <div class="hero__media reveal" data-d="2">
-      <div class="hero__bg" style="background-image:url('/assets/images/hero/road-network.jpg')"></div>
+      <div class="hero__bg" style="background-image:url('/assets/images/hero/road-network.jpg');background-image:image-set(url('/assets/images/hero/road-network.webp') type('image/webp'), url('/assets/images/hero/road-network.jpg') type('image/jpeg'))"></div>
     </div>
   </div>
 </section>
@@ -121,10 +123,10 @@
         <p><a class="scard__link" href="/about/" style="padding-top:4px">Подробнее о компании <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
       </div>
       <div class="facts">
-        <div class="fact reveal"><span class="fact__num">01</span><h3>Инжиниринг и производство</h3><p>Решаем сложносоставные инженерные задачи и разрабатываем технические решения под объект.</p></div>
-        <div class="fact reveal" data-d="1"><span class="fact__num">02</span><h3>Инновационные материалы</h3><p>Продвигаем новые технологии, материалы и оборудование на объекты капитального строительства.</p></div>
-        <div class="fact reveal" data-d="2"><span class="fact__num">03</span><h3>Член СРО</h3><p>Состоим в саморегулируемых организациях в области строительно-монтажных и проектных работ.</p></div>
-        <div class="fact reveal" data-d="3"><span class="fact__num">04</span><h3>Инженерное сопровождение</h3><p>Сопровождаем строительство и оказываем инженерно-технические услуги на всех стадиях.</p></div>
+        <div class="fact reveal"><span class="fact__num">01</span><p class="fact__title">Инжиниринг и производство</p><p>Решаем сложносоставные инженерные задачи и разрабатываем технические решения под объект.</p></div>
+        <div class="fact reveal" data-d="1"><span class="fact__num">02</span><p class="fact__title">Инновационные материалы</p><p>Продвигаем новые технологии, материалы и оборудование на объекты капитального строительства.</p></div>
+        <div class="fact reveal" data-d="2"><span class="fact__num">03</span><p class="fact__title">Член СРО</p><p>Состоим в саморегулируемых организациях в области строительно-монтажных и проектных работ.</p></div>
+        <div class="fact reveal" data-d="3"><span class="fact__num">04</span><p class="fact__title">Инженерное сопровождение</p><p>Сопровождаем строительство и оказываем инженерно-технические услуги на всех стадиях.</p></div>
       </div>
     </div>
   </div>
@@ -140,27 +142,27 @@
     </div>
     <div class="cards">
       <article class="scard reveal">
-        <div class="scard__media"><img src="/assets/images/services/production.jpg" alt="Производство дорожно-строительных материалов" loading="lazy"></div>
+        <div class="scard__media"><picture><source type="image/webp" srcset="/assets/images/services/production.webp"><img src="/assets/images/services/production.jpg" alt="Производство дорожно-строительных материалов" loading="lazy"></picture></div>
         <div class="scard__body"><h3>Производство</h3><p>Изготовим большой объём на индивидуальных условиях.</p>
           <a class="scard__link" href="/services/">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </article>
       <article class="scard reveal" data-d="1">
-        <div class="scard__media"><img src="/assets/images/services/supply-geosynthetics.jpg" alt="Поставка геосинтетических материалов" loading="lazy"></div>
+        <div class="scard__media"><picture><source type="image/webp" srcset="/assets/images/services/supply-geosynthetics.webp"><img src="/assets/images/services/supply-geosynthetics.jpg" alt="Поставка геосинтетических материалов" loading="lazy"></picture></div>
         <div class="scard__body"><h3>Поставка геосинтетических материалов</h3><p>Проконсультируем и подберём требуемый материал.</p>
           <a class="scard__link" href="/products/">Смотреть продукцию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </article>
       <article class="scard reveal" data-d="2">
-        <div class="scard__media"><img src="/assets/images/services/supply-pipes.png" alt="Поставка гофрированных труб" loading="lazy"></div>
+        <div class="scard__media"><picture><source type="image/webp" srcset="/assets/images/services/supply-pipes.webp"><img src="/assets/images/services/supply-pipes.png" alt="Поставка гофрированных труб" loading="lazy"></picture></div>
         <div class="scard__body"><h3>Поставка гофрированных труб</h3><p>Рассчитаем и произведём под вашу задачу.</p>
           <a class="scard__link" href="/products/">Смотреть продукцию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </article>
       <article class="scard reveal" data-d="3">
-        <div class="scard__media"><img src="/assets/images/services/installation.png" alt="Монтаж материалов на объекте" loading="lazy"></div>
+        <div class="scard__media"><picture><source type="image/webp" srcset="/assets/images/services/installation.webp"><img src="/assets/images/services/installation.png" alt="Монтаж материалов на объекте" loading="lazy"></picture></div>
         <div class="scard__body"><h3>Монтаж</h3><p>Доставим и смонтируем на вашем объекте.</p>
           <a class="scard__link" href="/services/">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </article>
       <article class="scard reveal" data-d="4">
-        <div class="scard__media"><img src="/assets/images/projects/r-215/r-215-02.jpg" alt="Механизированные работы на строительном объекте" loading="lazy"></div>
+        <div class="scard__media"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-02.webp"><img src="/assets/images/projects/r-215/r-215-02.jpg" alt="Механизированные работы на строительном объекте" loading="lazy"></picture></div>
         <div class="scard__body"><h3>Управление механизации</h3><p>Организация и координация механизированных работ на объекте.</p>
           <a class="scard__link" href="/services/#upravlenie-mehanizacii">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </article>
@@ -178,7 +180,7 @@
     </div>
     <div class="projects">
       <a class="prj reveal" href="/projects/veduchi/">
-        <div class="prj__bg" style="background-image:url('/assets/images/projects/veduchi/veduchi-01.jpg')"></div>
+        <div class="prj__bg" style="background-image:url('/assets/images/projects/veduchi/veduchi-01.jpg');background-image:image-set(url('/assets/images/projects/veduchi/veduchi-01.webp') type('image/webp'), url('/assets/images/projects/veduchi/veduchi-01.jpg') type('image/jpeg'))"></div>
         <div class="prj__body">
           <span class="prj__cat">Лавинозащита</span>
           <h3>Горнолыжный курорт «Ведучи»</h3>
@@ -187,7 +189,7 @@
         </div>
       </a>
       <a class="prj reveal" data-d="1" href="/projects/r-215/">
-        <div class="prj__bg" style="background-image:url('/assets/images/projects/r-215/r-215-01.jpg')"></div>
+        <div class="prj__bg" style="background-image:url('/assets/images/projects/r-215/r-215-01.jpg');background-image:image-set(url('/assets/images/projects/r-215/r-215-01.webp') type('image/webp'), url('/assets/images/projects/r-215/r-215-01.jpg') type('image/jpeg'))"></div>
         <div class="prj__body">
           <span class="prj__cat">Укрепление откосов</span>
           <h3>Федеральная автодорога Р-215</h3>
@@ -196,7 +198,7 @@
         </div>
       </a>
       <a class="prj reveal" data-d="2" href="/projects/dubrovka/">
-        <div class="prj__bg" style="background-image:url('/assets/images/projects/dubrovka/dubrovka-01.jpg')"></div>
+        <div class="prj__bg" style="background-image:url('/assets/images/projects/dubrovka/dubrovka-01.jpg');background-image:image-set(url('/assets/images/projects/dubrovka/dubrovka-01.webp') type('image/webp'), url('/assets/images/projects/dubrovka/dubrovka-01.jpg') type('image/jpeg'))"></div>
         <div class="prj__body">
           <span class="prj__cat">Шумозащитные экраны</span>
           <h3>Шумозащитный экран, ЖК Mypriority Дубровка</h3>
@@ -244,10 +246,10 @@
       <p class="section-sub">Будем рады увидеть вас в данном списке.</p>
     </div>
     <div class="gallery gallery--cert">
-      <a class="gtile gtile--cert reveal" data-lb="/assets/images/certificates/certificate-01.jpg" data-cap="Сертификат RC-Technologies"><img src="/assets/images/certificates/certificate-01.jpg" alt="Сертификат RC-Technologies" loading="lazy"></a>
-      <a class="gtile gtile--cert reveal" data-d="1" data-lb="/assets/images/certificates/certificate-02.jpg" data-cap="Сертификат RC-Technologies"><img src="/assets/images/certificates/certificate-02.jpg" alt="Сертификат RC-Technologies" loading="lazy"></a>
-      <a class="gtile gtile--cert reveal" data-d="2" data-lb="/assets/images/certificates/certificate-03.jpg" data-cap="Сертификат RC-Technologies"><img src="/assets/images/certificates/certificate-03.jpg" alt="Сертификат RC-Technologies" loading="lazy"></a>
-      <a class="gtile gtile--cert reveal" data-d="3" data-lb="/assets/images/reviews/review-01.jpg" data-cap="Отзыв о работе RC-Technologies"><img src="/assets/images/reviews/review-01.jpg" alt="Отзыв о работе RC-Technologies" loading="lazy"></a>
+      <a class="gtile gtile--cert reveal" data-lb="/assets/images/certificates/certificate-01.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-01.webp"><img src="/assets/images/certificates/certificate-01.jpg" alt="Сертификат RC-Technologies" loading="lazy"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="1" data-lb="/assets/images/certificates/certificate-02.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-02.webp"><img src="/assets/images/certificates/certificate-02.jpg" alt="Сертификат RC-Technologies" loading="lazy"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="2" data-lb="/assets/images/certificates/certificate-03.webp" data-cap="Сертификат RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/certificates/certificate-03.webp"><img src="/assets/images/certificates/certificate-03.jpg" alt="Сертификат RC-Technologies" loading="lazy"></picture></a>
+      <a class="gtile gtile--cert reveal" data-d="3" data-lb="/assets/images/reviews/review-01.webp" data-cap="Отзыв о работе RC-Technologies"><picture><source type="image/webp" srcset="/assets/images/reviews/review-01.webp"><img src="/assets/images/reviews/review-01.jpg" alt="Отзыв о работе RC-Technologies" loading="lazy"></picture></a>
     </div>
   </div>
 </section>
@@ -268,6 +270,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
@@ -281,7 +285,7 @@
         </div>
       </div>
       <div>
-        <h4>Навигация</h4>
+        <p class="footer__title">Навигация</p>
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
@@ -292,7 +296,7 @@
         </ul>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <p class="footer__title">Контакты</p>
         <div class="footer__contacts">
           <a href="tel:79671950555">+7 (967) 195-05-55</a>
           <a href="mailto:rc-technologies@yandex.ru">RC-Technologies@yandex.ru</a>

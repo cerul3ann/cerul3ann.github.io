@@ -9,10 +9,13 @@
 
   /* sticky header shadow on scroll */
   var header = doc.querySelector(".header");
+  var stuck = false;
   function onScroll() {
     if (!header) return;
-    if (window.scrollY > 24) header.classList.add("is-stuck");
-    else header.classList.remove("is-stuck");
+    /* only touch the DOM when the state actually flips — avoids redundant
+       class writes (and style recalcs) on every scroll frame */
+    var s = window.scrollY > 24;
+    if (s !== stuck) { header.classList.toggle("is-stuck", s); stuck = s; }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();

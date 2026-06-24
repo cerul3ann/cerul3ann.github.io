@@ -1,0 +1,80 @@
+# RC-Technologies — config for a future Apache host.
+# Note: GitHub Pages ignores this file; it only takes effect on Apache.
+
+# ---- Error documents ----
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+# ---- Directory index ----
+DirectoryIndex index.html
+
+# ---- Rewrites: old Tilda URLs -> new clean folder URLs ----
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Old Tilda pretty URLs -> new clean folder URLs
+  RewriteRule ^production/?$ /products/ [R=301,L]
+  RewriteRule ^veduchi/?$ /projects/veduchi/ [R=301,L]
+  RewriteRule ^r-215/?$ /projects/r-215/ [R=301,L]
+  RewriteRule ^dubrovka/?$ /projects/dubrovka/ [R=301,L]
+  RewriteRule ^test/?$ / [R=301,L]
+
+  # Old exported page files -> new clean folder URLs
+  RewriteRule ^page20457031\.html$ / [R=301,L]
+  RewriteRule ^page129910576\.html$ / [R=301,L]
+  RewriteRule ^page20589197\.html$ /products/ [R=301,L]
+  RewriteRule ^page43415420\.html$ /projects/ [R=301,L]
+  RewriteRule ^page43385433\.html$ /projects/veduchi/ [R=301,L]
+  RewriteRule ^page43420274\.html$ /projects/r-215/ [R=301,L]
+  RewriteRule ^page94737386\.html$ /projects/dubrovka/ [R=301,L]
+
+  # Enforce trailing slash on directory-style URLs (no dot, not already slashed)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]+$
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.+)$ /$1/ [R=301,L]
+</IfModule>
+
+# ---- MIME types ----
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+</IfModule>
+
+# ---- Compression ----
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml application/xml
+</IfModule>
+
+# ---- Caching ----
+# Conservative TTLs: long for static media, short + revalidate for code/markup.
+# No "immutable" is used because assets are not content-hashed yet.
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Images / fonts: safe to cache for a month
+  ExpiresByType image/webp                  "access plus 30 days"
+  ExpiresByType image/jpeg                  "access plus 30 days"
+  ExpiresByType image/png                   "access plus 30 days"
+  ExpiresByType image/svg+xml               "access plus 30 days"
+  ExpiresByType image/x-icon                "access plus 30 days"
+
+  # CSS / JS: cache a week but require revalidation
+  ExpiresByType text/css                    "access plus 7 days"
+  ExpiresByType application/javascript      "access plus 7 days"
+  ExpiresByType text/javascript             "access plus 7 days"
+
+  # HTML: always revalidate so content updates are picked up immediately
+  ExpiresByType text/html                   "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=604800, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpe?g|png|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

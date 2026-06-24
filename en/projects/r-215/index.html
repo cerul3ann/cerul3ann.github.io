@@ -79,8 +79,9 @@
   </div>
 </div>
 
+<main>
 <section class="phero">
-  <div class="phero__bg" style="background-image:url('/assets/images/projects/r-215/r-215-01.jpg')"></div>
+  <div class="phero__bg" style="background-image:url('/assets/images/projects/r-215/r-215-01.jpg');background-image:image-set(url('/assets/images/projects/r-215/r-215-01.webp') type('image/webp'), url('/assets/images/projects/r-215/r-215-01.jpg') type('image/jpeg'))"></div>
   <div class="container phero__inner">
     <nav class="crumbs reveal" aria-label="Breadcrumbs">
       <a href="/en/">Home</a><span>/</span><a href="/en/projects/">Projects</a><span>/</span><b>R-215</b>
@@ -103,9 +104,9 @@
       <h2>Photos from the site</h2>
     </div>
     <div class="gallery">
-      <a class="gtile reveal" data-lb="/assets/images/projects/r-215/r-215-01.jpg" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><img loading="lazy" src="/assets/images/projects/r-215/r-215-01.jpg" alt="R-215 — slope reinforcement with geogrid"></a>
-      <a class="gtile reveal" data-d="1" data-lb="/assets/images/projects/r-215/r-215-02.jpg" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><img loading="lazy" src="/assets/images/projects/r-215/r-215-02.jpg" alt="R-215 — roadside slopes"></a>
-      <a class="gtile reveal" data-d="2" data-lb="/assets/images/projects/r-215/r-215-03.jpg" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><img loading="lazy" src="/assets/images/projects/r-215/r-215-03.jpg" alt="R-215 — completed section of the highway"></a>
+      <a class="gtile reveal" data-lb="/assets/images/projects/r-215/r-215-01.webp" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-01.webp"><img loading="lazy" src="/assets/images/projects/r-215/r-215-01.jpg" alt="R-215 — slope reinforcement with geogrid"></picture></a>
+      <a class="gtile reveal" data-d="1" data-lb="/assets/images/projects/r-215/r-215-02.webp" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-02.webp"><img loading="lazy" src="/assets/images/projects/r-215/r-215-02.jpg" alt="R-215 — roadside slopes"></picture></a>
+      <a class="gtile reveal" data-d="2" data-lb="/assets/images/projects/r-215/r-215-03.webp" data-cap="R-215 Astrakhan – Makhachkala: slope reinforcement"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-03.webp"><img loading="lazy" src="/assets/images/projects/r-215/r-215-03.jpg" alt="R-215 — completed section of the highway"></picture></a>
     </div>
 
     <div class="cta-band reveal" style="margin-top:clamp(36px,5vw,64px)">
@@ -122,6 +123,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
@@ -135,7 +138,7 @@
         </div>
       </div>
       <div>
-        <h4>Navigation</h4>
+        <p class="footer__title">Navigation</p>
         <ul class="footer__nav">
           <li><a href="/en/about/">About us</a></li>
           <li><a href="/en/services/">Services</a></li>
@@ -146,7 +149,7 @@
         </ul>
       </div>
       <div>
-        <h4>Contacts</h4>
+        <p class="footer__title">Contacts</p>
         <div class="footer__contacts">
           <a href="tel:79671950555">+7 (967) 195-05-55</a>
           <a href="mailto:rc-technologies@yandex.ru">RC-Technologies@yandex.ru</a>

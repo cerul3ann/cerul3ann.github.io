@@ -79,8 +79,9 @@
   </div>
 </div>
 
+<main>
 <section class="phero">
-  <div class="phero__bg" style="background-image:url('/assets/images/projects/dubrovka/dubrovka-01.jpg')"></div>
+  <div class="phero__bg" style="background-image:url('/assets/images/projects/dubrovka/dubrovka-01.jpg');background-image:image-set(url('/assets/images/projects/dubrovka/dubrovka-01.webp') type('image/webp'), url('/assets/images/projects/dubrovka/dubrovka-01.jpg') type('image/jpeg'))"></div>
   <div class="container phero__inner">
     <nav class="crumbs reveal" aria-label="Хлебные крошки">
       <a href="/">Главная</a><span>/</span><a href="/projects/">Проекты</a><span>/</span><b>ЖК Mypriority Дубровка</b>
@@ -104,9 +105,9 @@
       <h2>Фотографии с объекта</h2>
     </div>
     <div class="gallery">
-      <a class="gtile reveal" data-lb="/assets/images/projects/dubrovka/dubrovka-01.jpg" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-01.jpg" alt="Шумозащитный экран в ЖК Mypriority Дубровка"></a>
-      <a class="gtile reveal" data-d="1" data-lb="/assets/images/projects/dubrovka/dubrovka-02.jpg" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-02.jpg" alt="Монтаж шумозащитного экрана"></a>
-      <a class="gtile reveal" data-d="2" data-lb="/assets/images/projects/dubrovka/dubrovka-03.jpg" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-03.jpg" alt="Готовый шумозащитный экран"></a>
+      <a class="gtile reveal" data-lb="/assets/images/projects/dubrovka/dubrovka-01.webp" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><picture><source type="image/webp" srcset="/assets/images/projects/dubrovka/dubrovka-01.webp"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-01.jpg" alt="Шумозащитный экран в ЖК Mypriority Дубровка"></picture></a>
+      <a class="gtile reveal" data-d="1" data-lb="/assets/images/projects/dubrovka/dubrovka-02.webp" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><picture><source type="image/webp" srcset="/assets/images/projects/dubrovka/dubrovka-02.webp"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-02.jpg" alt="Монтаж шумозащитного экрана"></picture></a>
+      <a class="gtile reveal" data-d="2" data-lb="/assets/images/projects/dubrovka/dubrovka-03.webp" data-cap="Шумозащитный экран в ЖК Mypriority Дубровка"><picture><source type="image/webp" srcset="/assets/images/projects/dubrovka/dubrovka-03.webp"><img loading="lazy" src="/assets/images/projects/dubrovka/dubrovka-03.jpg" alt="Готовый шумозащитный экран"></picture></a>
     </div>
 
     <div class="cta-band reveal" style="margin-top:clamp(36px,5vw,64px)">
@@ -123,6 +124,8 @@
   </div>
 </section>
 
+</main>
+
 <footer class="footer">
   <div class="container">
     <div class="footer__top">
@@ -136,7 +139,7 @@
         </div>
       </div>
       <div>
-        <h4>Навигация</h4>
+        <p class="footer__title">Навигация</p>
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
@@ -147,7 +150,7 @@
         </ul>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <p class="footer__title">Контакты</p>
         <div class="footer__contacts">
           <a href="tel:79671950555">+7 (967) 195-05-55</a>
           <a href="mailto:rc-technologies@yandex.ru">RC-Technologies@yandex.ru</a>
