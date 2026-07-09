@@ -33,9 +33,27 @@
     <nav class="nav" aria-label="Main navigation">
       <ul class="nav__list">
         <li><a href="/en/about/">About us</a></li>
-        <li><a href="/en/services/">Services</a></li>
+        <li class="nav__item has-mega">
+          <a class="nav__link" href="/en/services/">Services</a>
+          <button class="nav__caret" type="button" aria-label="Open services menu" aria-expanded="false" aria-controls="mega-services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega" id="mega-services">
+            <div class="mega__panel">
+              <div class="mega__title">Company services</div>
+              <nav class="mega__menu" aria-label="Company services">
+                <a class="mega__link" href="/en/services/#proizvodstvo">Manufacturing</a>
+                <a class="mega__link" href="/en/services/#postavka-geo">Geosynthetic supply</a>
+                <a class="mega__link" href="/en/services/#postavka-truby">Pipe supply</a>
+                <a class="mega__link" href="/en/services/#montazh">Installation</a>
+                <a class="mega__link" href="/en/services/#upravlenie-mehanizacii">Construction Equipment Coordination</a>
+              </nav>
+            </div>
+          </div>
+        </li>
         <li><a href="/en/products/">Products</a></li>
         <li><a href="/en/projects/">Projects</a></li>
+        <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
         <li><a href="/en/reviews/">Reviews</a></li>
         <li><a href="/en/contacts/">Contacts</a></li>
       </ul>
@@ -65,9 +83,22 @@
     </div>
     <ul class="drawer__list">
       <li><a href="/en/about/">About us</a></li>
-      <li><a href="/en/services/">Services</a></li>
+      <li>
+        <button class="drawer__acc" type="button" aria-expanded="false" aria-controls="drawer-services">Services
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drawer__panel" id="drawer-services"><div>
+          <a href="/en/services/">All services</a>
+          <a href="/en/services/#proizvodstvo">Manufacturing</a>
+          <a href="/en/services/#postavka-geo">Geosynthetic supply</a>
+          <a href="/en/services/#postavka-truby">Pipe supply</a>
+          <a href="/en/services/#montazh">Installation</a>
+          <a href="/en/services/#upravlenie-mehanizacii">Construction Equipment Coordination</a>
+        </div></div>
+      </li>
       <li><a href="/en/products/">Products</a></li>
       <li><a href="/en/projects/">Projects</a></li>
+      <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
       <li><a href="/en/reviews/">Reviews</a></li>
       <li><a href="/en/contacts/">Contacts</a></li>
     </ul>
@@ -136,6 +167,7 @@
         <ul class="footer__nav">
           <li><a href="/en/about/">About us</a></li>
           <li><a href="/en/services/">Services</a></li>
+          <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
           <li><a href="/en/products/">Products</a></li>
           <li><a href="/en/projects/">Projects</a></li>
           <li><a href="/en/reviews/">Reviews</a></li>

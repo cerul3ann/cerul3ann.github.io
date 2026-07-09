@@ -35,9 +35,27 @@
     <nav class="nav" aria-label="Main navigation">
       <ul class="nav__list">
         <li><a href="/en/about/">About us</a></li>
-        <li><a href="/en/services/">Services</a></li>
+        <li class="nav__item has-mega">
+          <a class="nav__link" href="/en/services/">Services</a>
+          <button class="nav__caret" type="button" aria-label="Open services menu" aria-expanded="false" aria-controls="mega-services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega" id="mega-services">
+            <div class="mega__panel">
+              <div class="mega__title">Company services</div>
+              <nav class="mega__menu" aria-label="Company services">
+                <a class="mega__link" href="/en/services/#proizvodstvo">Manufacturing</a>
+                <a class="mega__link" href="/en/services/#postavka-geo">Geosynthetic supply</a>
+                <a class="mega__link" href="/en/services/#postavka-truby">Pipe supply</a>
+                <a class="mega__link" href="/en/services/#montazh">Installation</a>
+                <a class="mega__link" href="/en/services/#upravlenie-mehanizacii">Construction Equipment Coordination</a>
+              </nav>
+            </div>
+          </div>
+        </li>
         <li><a href="/en/products/">Products</a></li>
         <li><a href="/en/projects/">Projects</a></li>
+        <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
         <li><a href="/en/reviews/">Reviews</a></li>
         <li><a href="/en/contacts/">Contacts</a></li>
       </ul>
@@ -67,9 +85,22 @@
     </div>
     <ul class="drawer__list">
       <li><a href="/en/about/">About us</a></li>
-      <li><a href="/en/services/">Services</a></li>
+      <li>
+        <button class="drawer__acc" type="button" aria-expanded="false" aria-controls="drawer-services">Services
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drawer__panel" id="drawer-services"><div>
+          <a href="/en/services/">All services</a>
+          <a href="/en/services/#proizvodstvo">Manufacturing</a>
+          <a href="/en/services/#postavka-geo">Geosynthetic supply</a>
+          <a href="/en/services/#postavka-truby">Pipe supply</a>
+          <a href="/en/services/#montazh">Installation</a>
+          <a href="/en/services/#upravlenie-mehanizacii">Construction Equipment Coordination</a>
+        </div></div>
+      </li>
       <li><a href="/en/products/">Products</a></li>
       <li><a href="/en/projects/">Projects</a></li>
+      <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
       <li><a href="/en/reviews/">Reviews</a></li>
       <li><a href="/en/contacts/">Contacts</a></li>
     </ul>
@@ -281,7 +312,6 @@
             <summary>Specifications</summary>
             <p><b>Purpose.</b> The waiting shelter is designed to protect passengers from the elements. It is a new-generation shelter with increased resistance to external impact.</p>
             <p><b>Advantages.</b> The frame is made of square-section steel profile 150×150 mm. The walls are solid polycarbonate reinforced with a perforated metal sheet. Pipe joints are sealed before painting. The metal surface is painted with alkyd enamel in two coats with a total thickness of 40 µm; coating class 1 per GOST 9.032-74.</p>
-            <p><a href="https://disk.yandex.ru/i/aPRqAUUOK30y6A" target="_blank" rel="noopener">Download price list</a></p>
           </details>
           <div class="pcard__foot"><a class="btn btn--sm btn--block" href="#order">Request a quote</a></div>
         </div>
@@ -299,16 +329,6 @@
           <div class="pcard__foot"><a class="btn btn--sm btn--block" href="#order">Request a quote</a></div>
         </div>
       </article>
-    </div>
-
-    <div class="cta-band reveal" style="margin-top:clamp(36px,5vw,64px)">
-      <div>
-        <h2>Need a price list or help choosing a material?</h2>
-        <p>We will send up-to-date prices and help you select a material to match your project's parameters.</p>
-      </div>
-      <a class="btn btn--light" href="https://disk.yandex.ru/i/aPRqAUUOK30y6A" target="_blank" rel="noopener">Download price list
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
     </div>
   </div>
 </section>
@@ -405,6 +425,7 @@
         <ul class="footer__nav">
           <li><a href="/en/about/">About us</a></li>
           <li><a href="/en/services/">Services</a></li>
+          <li><a href="/en/engineering-protection/">Engineering Protection</a></li>
           <li><a href="/en/products/">Products</a></li>
           <li><a href="/en/projects/">Projects</a></li>
           <li><a href="/en/reviews/">Reviews</a></li>

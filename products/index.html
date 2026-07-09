@@ -35,9 +35,27 @@
     <nav class="nav" aria-label="Основная навигация">
       <ul class="nav__list">
         <li><a href="/about/">О компании</a></li>
-        <li><a href="/services/">Услуги</a></li>
+        <li class="nav__item has-mega">
+          <a class="nav__link" href="/services/">Услуги</a>
+          <button class="nav__caret" type="button" aria-label="Открыть меню услуг" aria-expanded="false" aria-controls="mega-services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega" id="mega-services">
+            <div class="mega__panel">
+              <div class="mega__title">Услуги компании</div>
+              <nav class="mega__menu" aria-label="Услуги компании">
+                <a class="mega__link" href="/services/#proizvodstvo">Производство</a>
+                <a class="mega__link" href="/services/#postavka-geo">Поставка геосинтетики</a>
+                <a class="mega__link" href="/services/#postavka-truby">Поставка труб</a>
+                <a class="mega__link" href="/services/#montazh">Монтаж</a>
+                <a class="mega__link" href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+              </nav>
+            </div>
+          </div>
+        </li>
         <li><a href="/products/">Продукция</a></li>
         <li><a href="/projects/">Проекты</a></li>
+        <li><a href="/engineering-protection/">Инженерная защита</a></li>
         <li><a href="/reviews/">Отзывы</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
@@ -67,9 +85,22 @@
     </div>
     <ul class="drawer__list">
       <li><a href="/about/">О компании</a></li>
-      <li><a href="/services/">Услуги</a></li>
+      <li>
+        <button class="drawer__acc" type="button" aria-expanded="false" aria-controls="drawer-services">Услуги
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drawer__panel" id="drawer-services"><div>
+          <a href="/services/">Все услуги</a>
+          <a href="/services/#proizvodstvo">Производство</a>
+          <a href="/services/#postavka-geo">Поставка геосинтетики</a>
+          <a href="/services/#postavka-truby">Поставка труб</a>
+          <a href="/services/#montazh">Монтаж</a>
+          <a href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+        </div></div>
+      </li>
       <li><a href="/products/">Продукция</a></li>
       <li><a href="/projects/">Проекты</a></li>
+      <li><a href="/engineering-protection/">Инженерная защита</a></li>
       <li><a href="/reviews/">Отзывы</a></li>
       <li><a href="/contacts/">Контакты</a></li>
     </ul>
@@ -281,7 +312,6 @@
             <summary>Характеристики</summary>
             <p><b>Назначение.</b> Павильон ожидания предназначен для защиты пассажиров от атмосферных осадков. Представляет собой павильон нового поколения повышенной стойкости к внешнему воздействию.</p>
             <p><b>Преимущества.</b> Каркас выполнен из стального профиля квадратного сечения 150×150 мм. Стены — монолитный поликарбонат, усиленный металлическим перфорированным листом. Места сопряжения труб перед окраской герметизируются. Поверхность металла окрашивается алкидной эмалью в два слоя общей толщиной 40 мкм; класс покрытия — 1 по ГОСТ 9.032-74.</p>
-            <p><a href="https://disk.yandex.ru/i/aPRqAUUOK30y6A" target="_blank" rel="noopener">Скачать прайс-лист</a></p>
           </details>
           <div class="pcard__foot"><a class="btn btn--sm btn--block" href="#order">Оставить заявку</a></div>
         </div>
@@ -299,16 +329,6 @@
           <div class="pcard__foot"><a class="btn btn--sm btn--block" href="#order">Оставить заявку</a></div>
         </div>
       </article>
-    </div>
-
-    <div class="cta-band reveal" style="margin-top:clamp(36px,5vw,64px)">
-      <div>
-        <h2>Нужен прайс-лист или подбор материала?</h2>
-        <p>Пришлём актуальные цены и поможем подобрать материал под параметры вашего объекта.</p>
-      </div>
-      <a class="btn btn--light" href="https://disk.yandex.ru/i/aPRqAUUOK30y6A" target="_blank" rel="noopener">Скачать прайс-лист
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v12m0 0l-4-4m4 4l4-4M5 20h14" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
     </div>
   </div>
 </section>
@@ -405,6 +425,7 @@
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
+          <li><a href="/engineering-protection/">Инженерная защита</a></li>
           <li><a href="/products/">Продукция</a></li>
           <li><a href="/projects/">Проекты</a></li>
           <li><a href="/reviews/">Отзывы</a></li>

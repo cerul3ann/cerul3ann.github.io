@@ -35,9 +35,27 @@
     <nav class="nav" aria-label="Основная навигация">
       <ul class="nav__list">
         <li><a href="/about/">О компании</a></li>
-        <li><a href="/services/">Услуги</a></li>
+        <li class="nav__item has-mega">
+          <a class="nav__link" href="/services/">Услуги</a>
+          <button class="nav__caret" type="button" aria-label="Открыть меню услуг" aria-expanded="false" aria-controls="mega-services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega" id="mega-services">
+            <div class="mega__panel">
+              <div class="mega__title">Услуги компании</div>
+              <nav class="mega__menu" aria-label="Услуги компании">
+                <a class="mega__link" href="/services/#proizvodstvo">Производство</a>
+                <a class="mega__link" href="/services/#postavka-geo">Поставка геосинтетики</a>
+                <a class="mega__link" href="/services/#postavka-truby">Поставка труб</a>
+                <a class="mega__link" href="/services/#montazh">Монтаж</a>
+                <a class="mega__link" href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+              </nav>
+            </div>
+          </div>
+        </li>
         <li><a href="/products/">Продукция</a></li>
         <li><a href="/projects/">Проекты</a></li>
+        <li><a href="/engineering-protection/">Инженерная защита</a></li>
         <li><a href="/reviews/">Отзывы</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
@@ -67,9 +85,22 @@
     </div>
     <ul class="drawer__list">
       <li><a href="/about/">О компании</a></li>
-      <li><a href="/services/">Услуги</a></li>
+      <li>
+        <button class="drawer__acc" type="button" aria-expanded="false" aria-controls="drawer-services">Услуги
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drawer__panel" id="drawer-services"><div>
+          <a href="/services/">Все услуги</a>
+          <a href="/services/#proizvodstvo">Производство</a>
+          <a href="/services/#postavka-geo">Поставка геосинтетики</a>
+          <a href="/services/#postavka-truby">Поставка труб</a>
+          <a href="/services/#montazh">Монтаж</a>
+          <a href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+        </div></div>
+      </li>
       <li><a href="/products/">Продукция</a></li>
       <li><a href="/projects/">Проекты</a></li>
+      <li><a href="/engineering-protection/">Инженерная защита</a></li>
       <li><a href="/reviews/">Отзывы</a></li>
       <li><a href="/contacts/">Контакты</a></li>
     </ul>
@@ -181,6 +212,7 @@
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
+          <li><a href="/engineering-protection/">Инженерная защита</a></li>
           <li><a href="/products/">Продукция</a></li>
           <li><a href="/projects/">Проекты</a></li>
           <li><a href="/reviews/">Отзывы</a></li>

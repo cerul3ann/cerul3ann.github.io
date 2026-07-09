@@ -128,6 +128,134 @@
     });
   }
 
+  /* ===== services mega-menu (desktop) ===== */
+  var megaItems = Array.prototype.slice.call(doc.querySelectorAll(".nav__item.has-mega"));
+  if (megaItems.length) {
+    var closeAllMega = function (except) {
+      megaItems.forEach(function (it) {
+        if (it === except) return;
+        it.classList.remove("is-open");
+        var c = it.querySelector(".nav__caret");
+        if (c) c.setAttribute("aria-expanded", "false");
+      });
+    };
+    megaItems.forEach(function (it) {
+      var caret = it.querySelector(".nav__caret");
+      if (!caret) return;
+      caret.addEventListener("click", function (e) {
+        e.preventDefault();
+        var willOpen = !it.classList.contains("is-open");
+        closeAllMega(it);
+        it.classList.toggle("is-open", willOpen);
+        caret.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      });
+    });
+    /* close on outside click and on Escape */
+    doc.addEventListener("click", function (e) {
+      if (!e.target.closest(".nav__item.has-mega")) closeAllMega(null);
+    });
+    window.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeAllMega(null);
+    });
+  }
+
+  /* ===== drawer services accordion (mobile) ===== */
+  doc.querySelectorAll(".drawer__acc").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+  });
+
+  /* ===== showcase slider ===== */
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  Array.prototype.slice.call(doc.querySelectorAll("[data-slider]")).forEach(function (root) {
+    var track = root.querySelector(".slider__track");
+    var slides = track ? Array.prototype.slice.call(track.children) : [];
+    var dotsWrap = root.querySelector(".slider__dots");
+    if (!track || slides.length < 2) return;
+    var isEnS = (doc.documentElement.lang || "ru").toLowerCase().indexOf("en") === 0;
+    var goLabel = isEnS ? "Go to slide " : "Перейти к слайду ";
+    var idx = 0, timer = null;
+
+    /* build dots */
+    var dots = [];
+    if (dotsWrap) {
+      slides.forEach(function (_, i) {
+        var d = doc.createElement("button");
+        d.type = "button";
+        d.className = "slider__dot";
+        d.setAttribute("aria-label", goLabel + (i + 1));
+        d.addEventListener("click", function () { go(i, true); });
+        dotsWrap.appendChild(d);
+        dots.push(d);
+      });
+    }
+
+    function render() {
+      track.style.transform = "translateX(" + (-idx * 100) + "%)";
+      slides.forEach(function (s, i) {
+        var on = i === idx;
+        s.setAttribute("aria-hidden", on ? "false" : "true");
+        var link = s.querySelector("a");
+        if (link) link.setAttribute("tabindex", on ? "0" : "-1");
+      });
+      dots.forEach(function (d, i) {
+        d.classList.toggle("is-active", i === idx);
+        if (i === idx) d.setAttribute("aria-current", "true");
+        else d.removeAttribute("aria-current");
+      });
+    }
+    function go(i, user) {
+      idx = (i + slides.length) % slides.length;
+      render();
+      if (user) restart();
+    }
+    function next() { go(idx + 1); }
+    function prev() { go(idx - 1); }
+
+    function start() {
+      if (reduceMotion || timer) return;
+      timer = window.setInterval(next, 5500);
+    }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function restart() { stop(); start(); }
+
+    var pv = root.querySelector(".slider__arrow--prev");
+    var nx = root.querySelector(".slider__arrow--next");
+    if (pv) pv.addEventListener("click", function () { prev(); restart(); });
+    if (nx) nx.addEventListener("click", function () { next(); restart(); });
+
+    /* pause on hover / focus, and when the tab is hidden */
+    root.addEventListener("mouseenter", stop);
+    root.addEventListener("mouseleave", start);
+    root.addEventListener("focusin", stop);
+    root.addEventListener("focusout", start);
+    doc.addEventListener("visibilitychange", function () {
+      if (doc.hidden) stop(); else start();
+    });
+
+    /* keyboard arrows when focus is inside the slider */
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { prev(); restart(); }
+      else if (e.key === "ArrowRight") { next(); restart(); }
+    });
+
+    /* touch / pointer swipe */
+    var x0 = null;
+    root.addEventListener("pointerdown", function (e) { x0 = e.clientX; stop(); });
+    root.addEventListener("pointerup", function (e) {
+      if (x0 === null) return;
+      var dx = e.clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) { dx < 0 ? next() : prev(); }
+      start();
+    });
+    root.addEventListener("pointercancel", function () { x0 = null; start(); });
+
+    render();
+    start();
+  });
+
   /* current year */
   doc.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();

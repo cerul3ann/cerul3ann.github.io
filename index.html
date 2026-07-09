@@ -34,9 +34,27 @@
     <nav class="nav" aria-label="Основная навигация">
       <ul class="nav__list">
         <li><a href="/about/">О компании</a></li>
-        <li><a href="/services/">Услуги</a></li>
+        <li class="nav__item has-mega">
+          <a class="nav__link" href="/services/">Услуги</a>
+          <button class="nav__caret" type="button" aria-label="Открыть меню услуг" aria-expanded="false" aria-controls="mega-services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mega" id="mega-services">
+            <div class="mega__panel">
+              <div class="mega__title">Услуги компании</div>
+              <nav class="mega__menu" aria-label="Услуги компании">
+                <a class="mega__link" href="/services/#proizvodstvo">Производство</a>
+                <a class="mega__link" href="/services/#postavka-geo">Поставка геосинтетики</a>
+                <a class="mega__link" href="/services/#postavka-truby">Поставка труб</a>
+                <a class="mega__link" href="/services/#montazh">Монтаж</a>
+                <a class="mega__link" href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+              </nav>
+            </div>
+          </div>
+        </li>
         <li><a href="/products/">Продукция</a></li>
         <li><a href="/projects/">Проекты</a></li>
+        <li><a href="/engineering-protection/">Инженерная защита</a></li>
         <li><a href="/reviews/">Отзывы</a></li>
         <li><a href="/contacts/">Контакты</a></li>
       </ul>
@@ -66,9 +84,22 @@
     </div>
     <ul class="drawer__list">
       <li><a href="/about/">О компании</a></li>
-      <li><a href="/services/">Услуги</a></li>
+      <li>
+        <button class="drawer__acc" type="button" aria-expanded="false" aria-controls="drawer-services">Услуги
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="drawer__panel" id="drawer-services"><div>
+          <a href="/services/">Все услуги</a>
+          <a href="/services/#proizvodstvo">Производство</a>
+          <a href="/services/#postavka-geo">Поставка геосинтетики</a>
+          <a href="/services/#postavka-truby">Поставка труб</a>
+          <a href="/services/#montazh">Монтаж</a>
+          <a href="/services/#upravlenie-mehanizacii">Управление механизацией</a>
+        </div></div>
+      </li>
       <li><a href="/products/">Продукция</a></li>
       <li><a href="/projects/">Проекты</a></li>
+      <li><a href="/engineering-protection/">Инженерная защита</a></li>
       <li><a href="/reviews/">Отзывы</a></li>
       <li><a href="/contacts/">Контакты</a></li>
     </ul>
@@ -104,6 +135,89 @@
     </div>
     <div class="hero__media reveal" data-d="2">
       <div class="hero__bg" style="background-image:url('/assets/images/hero/road-network.jpg');background-image:image-set(url('/assets/images/hero/road-network.webp') type('image/webp'), url('/assets/images/hero/road-network.jpg') type('image/jpeg'))"></div>
+    </div>
+  </div>
+</section>
+
+<!-- showcase slider -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Направления работы</span>
+      <h2 class="section-title">Материалы, монтаж и инженерная защита</h2>
+      <p class="section-sub">От производства и поставки геосинтетики и труб до монтажа на объекте и инженерной защиты территорий.</p>
+    </div>
+    <div class="slider reveal" data-slider aria-roledescription="Слайдер" aria-label="Направления работы компании">
+      <div class="slider__viewport">
+        <ul class="slider__track">
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/engineering-protection/hero.webp"><img src="/assets/images/engineering-protection/hero.jpg" alt="Инженерная защита территорий на горном склоне" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Инженерная защита</span>
+              <h3>Инженерная защита территорий</h3>
+              <p>Закрепление оползнеопасных склонов и откосов, подпорные стены, МГТС и противоэрозионная защита.</p>
+              <a class="slide__link" href="/engineering-protection/">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/engineering-protection/nagelnoe-kreplenie.webp"><img src="/assets/images/engineering-protection/nagelnoe-kreplenie.jpg" alt="Нагельное крепление склона" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Крепление склонов</span>
+              <h3>Нагельное крепление склонов</h3>
+              <p>Закрепление неустойчивых массивов грунта и скальных пород без изменения рельефа.</p>
+              <a class="slide__link" href="/engineering-protection/#nagelnoe-kreplenie">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/engineering-protection/mgts.webp"><img src="/assets/images/engineering-protection/mgts.jpg" alt="Устройство многофункциональной геотехнической системы" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Геотехника</span>
+              <h3>МГТС</h3>
+              <p>Грунтовые нагели и анкеры, буроинъекционные микросваи и тяги в одном технологическом цикле.</p>
+              <a class="slide__link" href="/engineering-protection/#mgts">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/services/supply-geosynthetics.webp"><img src="/assets/images/services/supply-geosynthetics.jpg" alt="Геосинтетические материалы" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Поставка</span>
+              <h3>Геосинтетические материалы</h3>
+              <p>Проконсультируем и подберём требуемый материал под задачи вашего объекта.</p>
+              <a class="slide__link" href="/products/">Смотреть продукцию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/services/supply-pipes.webp"><img src="/assets/images/services/supply-pipes.png" alt="Гофрированные трубы" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Поставка</span>
+              <h3>Гофрированные трубы</h3>
+              <p>Рассчитаем и произведём гофрированные трубы под вашу задачу.</p>
+              <a class="slide__link" href="/products/">Смотреть продукцию <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/services/installation.webp"><img src="/assets/images/services/installation.png" alt="Монтаж материалов на объекте" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Монтаж</span>
+              <h3>Монтаж на объекте</h3>
+              <p>Доставим и смонтируем материалы на вашем объекте под ключ.</p>
+              <a class="slide__link" href="/services/#montazh">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+          <li class="slide" aria-roledescription="Слайд">
+            <div class="slide__media"><picture><source type="image/webp" srcset="/assets/images/projects/r-215/r-215-02.webp"><img src="/assets/images/projects/r-215/r-215-02.jpg" alt="Механизированные работы на строительном объекте" loading="lazy"></picture></div>
+            <div class="slide__cap">
+              <span class="slide__eyebrow">Механизация</span>
+              <h3>Управление механизацией</h3>
+              <p>Организация и координация механизированных работ на объекте.</p>
+              <a class="slide__link" href="/services/#upravlenie-mehanizacii">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <button class="slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="slider__dots" role="tablist" aria-label="Навигация по слайдам"></div>
     </div>
   </div>
 </section>
@@ -289,6 +403,7 @@
         <ul class="footer__nav">
           <li><a href="/about/">О компании</a></li>
           <li><a href="/services/">Услуги</a></li>
+          <li><a href="/engineering-protection/">Инженерная защита</a></li>
           <li><a href="/products/">Продукция</a></li>
           <li><a href="/projects/">Проекты</a></li>
           <li><a href="/reviews/">Отзывы</a></li>
