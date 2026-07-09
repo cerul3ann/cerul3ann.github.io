@@ -954,12 +954,15 @@ button { font-family: inherit; }
 .slider__viewport { overflow: hidden; border-radius: var(--radius); }
 .slider__track {
   display: flex; margin: 0; padding: 0; list-style: none;
-  transition: transform .6s var(--ease);
+  transition: transform .7s var(--ease);
   will-change: transform;
 }
 .slide { position: relative; flex: 0 0 100%; min-width: 0; }
-.slide__media { aspect-ratio: 16 / 7; background: var(--bg-alt); }
+.slide__media { aspect-ratio: 16 / 7; background: var(--bg-alt); overflow: hidden; }
 .slide__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* subtle Ken Burns on the active slide (JS-driven; skipped without JS) */
+.js .slide__media img { transform: scale(1.004); transition: transform 7s var(--ease); }
+.js .slide[aria-hidden="false"] .slide__media img { transform: scale(1.07); }
 .slide::after {
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(20,23,28,.82) 0%, rgba(20,23,28,.5) 42%, rgba(20,23,28,.05) 72%);
@@ -976,7 +979,7 @@ button { font-family: inherit; }
   color: #fff; background: var(--accent);
   padding: 5px 11px; border-radius: 100px;
 }
-.slide__cap h3 { font-size: clamp(21px, 3vw, 34px); color: #fff; margin: 0 0 10px; }
+.slide__cap h3 { font-size: clamp(23px, 3.4vw, 40px); line-height: 1.12; color: #fff; margin: 0 0 10px; }
 .slide__cap p { font-size: clamp(14.5px, 1.4vw, 17px); color: #dfe3e8; line-height: 1.55; max-width: 460px; }
 .slide__link {
   display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
@@ -987,6 +990,23 @@ button { font-family: inherit; }
 .slide__link:hover { background: var(--accent-d); transform: translateY(-1px); }
 .slide__link svg { width: 17px; height: 17px; transition: transform .2s var(--ease); }
 .slide__link:hover svg { transform: translateX(3px); }
+
+/* staggered caption reveal on the active slide (JS-driven; full content stays visible without JS).
+   Uses animations (not transitions) so the CTA keeps its own hover transitions intact. */
+@keyframes slideCapRise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes slideCapFade { from { opacity: 0; } to { opacity: 1; } }
+.js .slide .slide__eyebrow,
+.js .slide .slide__cap h3,
+.js .slide .slide__cap p,
+.js .slide .slide__link { opacity: 0; }
+.js .slide[aria-hidden="false"] .slide__eyebrow,
+.js .slide[aria-hidden="false"] .slide__cap h3,
+.js .slide[aria-hidden="false"] .slide__cap p { animation: slideCapRise .55s var(--ease) both; }
+.js .slide[aria-hidden="false"] .slide__link { animation: slideCapFade .55s var(--ease) both; }
+.js .slide[aria-hidden="false"] .slide__eyebrow { animation-delay: .06s; }
+.js .slide[aria-hidden="false"] .slide__cap h3  { animation-delay: .14s; }
+.js .slide[aria-hidden="false"] .slide__cap p   { animation-delay: .22s; }
+.js .slide[aria-hidden="false"] .slide__link    { animation-delay: .30s; }
 
 .slider__arrow {
   position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
@@ -1015,6 +1035,12 @@ button { font-family: inherit; }
 .slider__dot.is-active { background: var(--accent); transform: scale(1.25); }
 @media (prefers-reduced-motion: reduce) {
   .slider__track { transition: none; }
+  .js .slide .slide__eyebrow,
+  .js .slide .slide__cap h3,
+  .js .slide .slide__cap p,
+  .js .slide .slide__link { opacity: 1; animation: none; }
+  .js .slide__media img,
+  .js .slide[aria-hidden="false"] .slide__media img { transform: none; transition: none; }
 }
 @media (max-width: 760px) {
   .slide__media { aspect-ratio: 4 / 5; }
@@ -1023,6 +1049,48 @@ button { font-family: inherit; }
   .slider__arrow { width: 40px; height: 40px; }
   .slider__arrow--prev { left: 10px; }
   .slider__arrow--next { right: 10px; }
+}
+
+/* ---- top hero-slider (full-bleed, first block after header) ---- */
+.hero-slider { position: relative; }
+.slider--hero .slider__viewport { border-radius: 0; }
+.slider--hero .slide__media { aspect-ratio: auto; height: clamp(460px, 74vh, 700px); }
+.slider--hero .slide::after {
+  background: linear-gradient(90deg, rgba(16,19,24,.86) 0%, rgba(16,19,24,.58) 45%, rgba(16,19,24,.16) 80%);
+}
+.slider--hero .slide__cap {
+  position: absolute; inset: 0; left: 0; right: 0; bottom: 0;
+  max-width: none; display: flex; align-items: center;
+}
+.slider--hero .slide__cap-box { max-width: 640px; }
+.slider--hero .slide__cap h3 { font-size: clamp(28px, 4.4vw, 52px); margin: 0 0 14px; }
+.slider--hero .slide__cap p { font-size: clamp(15px, 1.5vw, 18.5px); color: #e6e9ee; max-width: 560px; }
+.slider--hero .slide__link { margin-top: 24px; padding: 13px 24px; font-size: 15px; }
+/* transparent glassy arrows on the hero (not heavy) */
+.slider--hero .slider__arrow {
+  width: 50px; height: 50px;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.42);
+  color: #fff; box-shadow: none;
+  -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+}
+.slider--hero .slider__arrow:hover { background: rgba(255,255,255,.32); }
+.slider--hero .slider__arrow--prev { left: clamp(12px, 2.4vw, 30px); }
+.slider--hero .slider__arrow--next { right: clamp(12px, 2.4vw, 30px); }
+/* dots overlaid at bottom-center: active red, others calm light */
+.slider--hero .slider__dots {
+  position: absolute; left: 0; right: 0; bottom: clamp(16px, 3vw, 28px);
+  margin-top: 0; z-index: 2;
+}
+.slider--hero .slider__dot { background: rgba(255,255,255,.5); }
+.slider--hero .slider__dot:hover { background: rgba(255,255,255,.8); }
+.slider--hero .slider__dot.is-active { background: var(--accent); }
+@media (max-width: 760px) {
+  .slider--hero .slide__media { aspect-ratio: auto; height: clamp(440px, 78vh, 600px); }
+  .slider--hero .slide::after {
+    background: linear-gradient(180deg, rgba(16,19,24,.5) 0%, rgba(16,19,24,.62) 48%, rgba(16,19,24,.82) 100%);
+  }
+  .slider--hero .slide__cap-box { max-width: none; }
 }
 
 /* ============ ENGINEERING PROTECTION PAGE ============ */
